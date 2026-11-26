@@ -42,4 +42,6 @@ Cole aqui a saída real do comando nslookup.
 
 Adicione as capturas de tela das evidências do Network e DNS.
 
-O formulário de agendamento da Clínica Vida+ precisa utilizar HTTPS para proteger as informações transmitidas entre o paciente e o servidor. Essa proteção é importante porque o formulário pode conter dados pessoais, como nome, telefone e informações relacionadas à saúde do paciente. O HTTPS utiliza criptografia para dificultar que terceiros interceptem e leiam essas informações durante a transmissão. Assim, oferece mais segurança e privacidade aos pacientes.
+## Por que utilizar HTTPS?
+
+O formulário de agendamento da Clínica Vida+ precisa utilizar HTTPS para proteger os dados transmitidos entre o paciente e o servidor. Isso é importante porque o formulário pode conter dados pessoais, como nome, telefone e informações relacionadas à saúde. O HTTPS utiliza criptografia para proteger essas informações durante a transmissão, garantindo mais segurança e privacidade aos pacientes.
